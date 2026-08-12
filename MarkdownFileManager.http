@@ -1,0 +1,29 @@
+@baseUrl = {{$dotenv BASE_URL}}
+
+### Publica uma notificação de arquivo PDF
+POST {{baseUrl}}/api/file-notifications
+Content-Type: application/json
+
+{
+  "fileName": "relatorio-mensal.pdf",
+  "networkPath": "\\\\fileserver\\departamento\\relatorios\\relatorio-mensal.pdf",
+  "fileExtension": ".pdf",
+  "contentType": "application/pdf",
+  "fileSizeInBytes": 245760,
+  "lastModifiedAt": "2026-08-07T07:30:00Z"
+}
+
+###
+
+### Publica uma notificação de arquivo CSV
+POST {{baseUrl}}/api/file-notifications
+Content-Type: application/json
+
+{
+  "fileName": "clientes.csv",
+  "networkPath": "\\\\fileserver\\dados\\clientes.csv",
+  "fileExtension": ".csv",
+  "contentType": "text/csv",
+  "fileSizeInBytes": 8192,
+  "lastModifiedAt": "2026-08-07T08:00:00Z"
+}

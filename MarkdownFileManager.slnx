@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FileManager.Publisher.Api/FileManager.Publisher.Api.csproj" />
+  <Project Path="MarkdownFileManager.AppHost/MarkdownFileManager.AppHost.csproj" />
+  <Project Path="FileManager.Consumer.Svc/FileManager.Consumer.Svc.csproj" />
+  <Project Path="MarkdownFileManager.ServiceDefaults/MarkdownFileManager.ServiceDefaults.csproj" />
+</Solution>
